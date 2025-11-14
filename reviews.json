@@ -1,0 +1,217 @@
+[
+  {
+    "review_id": "REV001",
+    "product_id": "PROD001",
+    "customer_id": "CUST001",
+    "order_id": "ORD2025001",
+    "rating": 5,
+    "title": "Outstanding sound quality!",
+    "review_text": "These headphones exceeded my expectations. The noise cancellation is superb and the battery lasts all day. Very comfortable for long listening sessions. Highly recommend!",
+    "helpful_count": 23,
+    "verified_purchase": true,
+    "review_date": "2025-11-14T10:30:00Z",
+    "response": {
+      "responder": "SoundMax Support",
+      "response_text": "Thank you for your wonderful review! We're thrilled that you're enjoying your headphones.",
+      "response_date": "2025-11-14T15:20:00Z"
+    }
+  },
+  {
+    "review_id": "REV002",
+    "product_id": "PROD002",
+    "customer_id": "CUST002",
+    "order_id": "ORD2025002",
+    "rating": 5,
+    "title": "Best fitness tracker I've owned",
+    "review_text": "Accurate heart rate monitoring, GPS works flawlessly, and the sleep tracking has helped me improve my rest. The battery life is impressive - easily 5 days between charges.",
+    "helpful_count": 45,
+    "verified_purchase": true,
+    "review_date": "2025-11-10T14:15:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV003",
+    "product_id": "PROD004",
+    "customer_id": "CUST001",
+    "order_id": "ORD2025009",
+    "rating": 5,
+    "title": "Keeps drinks cold all day",
+    "review_text": "I put ice water in this bottle at 7am and it still had ice at 6pm. No leaks, easy to clean, and looks great. Worth every penny!",
+    "helpful_count": 67,
+    "verified_purchase": true,
+    "review_date": "2025-11-09T09:45:00Z",
+    "response": {
+      "responder": "HydroLife Team",
+      "response_text": "We're so glad you're loving your bottle! Stay hydrated!",
+      "response_date": "2025-11-09T16:30:00Z"
+    }
+  },
+  {
+    "review_id": "REV004",
+    "product_id": "PROD007",
+    "customer_id": "CUST004",
+    "order_id": "ORD2025004",
+    "rating": 4,
+    "title": "Beautiful bag, sturdy construction",
+    "review_text": "The leather is high quality and the laptop compartment is well-padded. My only complaint is that it doesn't have many pockets for organization. Overall very satisfied.",
+    "helpful_count": 18,
+    "verified_purchase": true,
+    "review_date": "2025-11-12T11:20:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV005",
+    "product_id": "PROD009",
+    "customer_id": "CUST002",
+    "order_id": "ORD2025002",
+    "rating": 5,
+    "title": "Perfect for marathon training",
+    "review_text": "I've run over 100 miles in these shoes and they still feel great. Excellent cushioning without being too soft. My knees feel better after long runs.",
+    "helpful_count": 92,
+    "verified_purchase": true,
+    "review_date": "2025-11-11T08:30:00Z",
+    "response": {
+      "responder": "RunPro",
+      "response_text": "Congratulations on your training! We're proud to support your running journey.",
+      "response_date": "2025-11-11T12:45:00Z"
+    }
+  },
+  {
+    "review_id": "REV006",
+    "product_id": "PROD003",
+    "customer_id": "CUST003",
+    "order_id": "ORD2025003",
+    "rating": 4,
+    "title": "Comfortable and eco-friendly",
+    "review_text": "Soft fabric, fits well, and I love that it's organic cotton. The color is exactly as shown. Only 4 stars because it shrunk a tiny bit after washing.",
+    "helpful_count": 12,
+    "verified_purchase": true,
+    "review_date": "2025-11-13T16:10:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV007",
+    "product_id": "PROD001",
+    "customer_id": "CUST008",
+    "order_id": "ORD2025008",
+    "rating": 5,
+    "title": "Great for work and travel",
+    "review_text": "I use these headphones daily for video calls and they're fantastic. Clear microphone, comfortable fit, and the noise cancellation helps me focus in busy environments.",
+    "helpful_count": 31,
+    "verified_purchase": true,
+    "review_date": "2025-11-11T13:55:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV008",
+    "product_id": "PROD010",
+    "customer_id": "CUST008",
+    "order_id": "ORD2025008",
+    "rating": 4,
+    "title": "Good portable charger",
+    "review_text": "Charges my phone twice before needing a recharge. Compact size fits in my pocket. Fast charging works well. Would give 5 stars if it came with a carrying case.",
+    "helpful_count": 56,
+    "verified_purchase": true,
+    "review_date": "2025-11-10T17:25:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV009",
+    "product_id": "PROD005",
+    "customer_id": "CUST004",
+    "order_id": "ORD2025004",
+    "rating": 5,
+    "title": "Excellent yoga mat",
+    "review_text": "The extra thickness makes a huge difference for my knees during yoga. Non-slip surface is excellent even when I'm sweaty. Easy to roll up and carry.",
+    "helpful_count": 28,
+    "verified_purchase": true,
+    "review_date": "2025-11-12T09:40:00Z",
+    "response": {
+      "responder": "ZenFit",
+      "response_text": "Namaste! Thank you for choosing ZenFit for your practice.",
+      "response_date": "2025-11-12T14:15:00Z"
+    }
+  },
+  {
+    "review_id": "REV010",
+    "product_id": "PROD008",
+    "customer_id": "CUST006",
+    "order_id": "ORD2025006",
+    "rating": 4,
+    "title": "Fast boiling, good value",
+    "review_text": "Boils water quickly and shuts off automatically. Looks nice on my counter. The only downside is it's a bit loud when boiling, but that's a minor issue.",
+    "helpful_count": 15,
+    "verified_purchase": true,
+    "review_date": "2025-11-13T12:30:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV011",
+    "product_id": "PROD006",
+    "customer_id": "CUST006",
+    "order_id": "ORD2025006",
+    "rating": 4,
+    "title": "Great desk lamp with USB charging",
+    "review_text": "Bright adjustable light perfect for reading and work. The USB port is super convenient. Touch controls are responsive. Wish it had memory for brightness settings.",
+    "helpful_count": 22,
+    "verified_purchase": true,
+    "review_date": "2025-11-13T15:45:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV012",
+    "product_id": "PROD004",
+    "customer_id": "CUST002",
+    "order_id": "ORD2025002",
+    "rating": 5,
+    "title": "Perfect water bottle",
+    "review_text": "I bought two of these. One for work, one for the gym. They keep ice frozen for 24+ hours easily. The wide mouth makes adding ice cubes simple.",
+    "helpful_count": 41,
+    "verified_purchase": true,
+    "review_date": "2025-11-11T19:20:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV013",
+    "product_id": "PROD003",
+    "customer_id": "CUST006",
+    "order_id": "ORD2025006",
+    "rating": 5,
+    "title": "Soft and well-made",
+    "review_text": "The fabric quality is excellent. After several washes it still looks new. True to size and very comfortable. Will definitely buy more colors.",
+    "helpful_count": 9,
+    "verified_purchase": true,
+    "review_date": "2025-11-13T10:15:00Z",
+    "response": {
+      "responder": "EcoWear",
+      "response_text": "Thank you for supporting sustainable fashion!",
+      "response_date": "2025-11-13T14:50:00Z"
+    }
+  },
+  {
+    "review_id": "REV014",
+    "product_id": "PROD007",
+    "customer_id": "CUST008",
+    "order_id": "ORD2025008",
+    "rating": 5,
+    "title": "Professional looking bag",
+    "review_text": "This bag looks expensive and professional. The leather is genuine and smells great. Fits my 15 inch laptop perfectly with room for documents and accessories.",
+    "helpful_count": 38,
+    "verified_purchase": true,
+    "review_date": "2025-11-10T20:05:00Z",
+    "response": null
+  },
+  {
+    "review_id": "REV015",
+    "product_id": "PROD009",
+    "customer_id": "CUST008",
+    "order_id": "ORD2025008",
+    "rating": 4,
+    "title": "Comfortable running shoes",
+    "review_text": "Very lightweight and breathable. Good arch support. I've been using them for 5K runs and they perform well. Took about a week to break in fully.",
+    "helpful_count": 25,
+    "verified_purchase": true,
+    "review_date": "2025-11-10T18:50:00Z",
+    "response": null
+  }
+]

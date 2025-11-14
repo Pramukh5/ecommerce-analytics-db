@@ -1,0 +1,389 @@
+[
+  {
+    "order_id": "ORD2025001",
+    "customer_id": "CUST001",
+    "order_date": "2025-11-10T14:22:35Z",
+    "status": "Delivered",
+    "payment_method": "Credit Card",
+    "payment_status": "Paid",
+    "subtotal": 159.98,
+    "tax": 14.40,
+    "shipping_cost": 8.99,
+    "discount": 16.00,
+    "total_amount": 167.37,
+    "shipping_address": {
+      "street": "123 Maple Street",
+      "city": "Portland",
+      "state": "OR",
+      "zip_code": "97201",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD001",
+        "product_name": "Wireless Bluetooth Headphones",
+        "quantity": 1,
+        "unit_price": 79.99,
+        "total_price": 79.99
+      },
+      {
+        "product_id": "PROD001",
+        "product_name": "Wireless Bluetooth Headphones",
+        "quantity": 1,
+        "unit_price": 79.99,
+        "total_price": 79.99
+      }
+    ],
+    "delivery_date": "2025-11-13T16:45:00Z",
+    "tracking_number": "TRK1234567890"
+  },
+  {
+    "order_id": "ORD2025002",
+    "customer_id": "CUST002",
+    "order_date": "2025-11-09T09:15:22Z",
+    "status": "Shipped",
+    "payment_method": "PayPal",
+    "payment_status": "Paid",
+    "subtotal": 379.96,
+    "tax": 34.20,
+    "shipping_cost": 0.00,
+    "discount": 38.00,
+    "total_amount": 376.16,
+    "shipping_address": {
+      "street": "456 Oak Avenue",
+      "city": "Austin",
+      "state": "TX",
+      "zip_code": "78701",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD002",
+        "product_name": "Smart Fitness Watch",
+        "quantity": 1,
+        "unit_price": 199.99,
+        "total_price": 199.99
+      },
+      {
+        "product_id": "PROD009",
+        "product_name": "Running Shoes",
+        "quantity": 1,
+        "unit_price": 119.99,
+        "total_price": 119.99
+      },
+      {
+        "product_id": "PROD004",
+        "product_name": "Stainless Steel Water Bottle",
+        "quantity": 2,
+        "unit_price": 29.99,
+        "total_price": 59.98
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": "TRK2345678901"
+  },
+  {
+    "order_id": "ORD2025003",
+    "customer_id": "CUST003",
+    "order_date": "2025-11-12T16:30:45Z",
+    "status": "Processing",
+    "payment_method": "Credit Card",
+    "payment_status": "Paid",
+    "subtotal": 74.98,
+    "tax": 6.75,
+    "shipping_cost": 5.99,
+    "discount": 0.00,
+    "total_amount": 87.72,
+    "shipping_address": {
+      "street": "789 Pine Road",
+      "city": "Seattle",
+      "state": "WA",
+      "zip_code": "98101",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD003",
+        "product_name": "Organic Cotton T-Shirt",
+        "quantity": 3,
+        "unit_price": 24.99,
+        "total_price": 74.97
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": null
+  },
+  {
+    "order_id": "ORD2025004",
+    "customer_id": "CUST004",
+    "order_date": "2025-11-08T11:20:15Z",
+    "status": "Delivered",
+    "payment_method": "Debit Card",
+    "payment_status": "Paid",
+    "subtotal": 139.98,
+    "tax": 12.60,
+    "shipping_cost": 8.99,
+    "discount": 14.00,
+    "total_amount": 147.57,
+    "shipping_address": {
+      "street": "321 Elm Boulevard",
+      "city": "Denver",
+      "state": "CO",
+      "zip_code": "80201",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD007",
+        "product_name": "Leather Laptop Bag",
+        "quantity": 1,
+        "unit_price": 89.99,
+        "total_price": 89.99
+      },
+      {
+        "product_id": "PROD005",
+        "product_name": "Yoga Mat Pro",
+        "quantity": 1,
+        "unit_price": 49.99,
+        "total_price": 49.99
+      }
+    ],
+    "delivery_date": "2025-11-11T14:30:00Z",
+    "tracking_number": "TRK3456789012"
+  },
+  {
+    "order_id": "ORD2025005",
+    "customer_id": "CUST005",
+    "order_date": "2025-11-13T08:45:30Z",
+    "status": "Pending",
+    "payment_method": "Credit Card",
+    "payment_status": "Pending",
+    "subtotal": 59.98,
+    "tax": 5.40,
+    "shipping_cost": 5.99,
+    "discount": 0.00,
+    "total_amount": 71.37,
+    "shipping_address": {
+      "street": "654 Birch Lane",
+      "city": "Boston",
+      "state": "MA",
+      "zip_code": "02101",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD010",
+        "product_name": "Portable Phone Charger",
+        "quantity": 3,
+        "unit_price": 19.99,
+        "total_price": 59.97
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": null
+  },
+  {
+    "order_id": "ORD2025006",
+    "customer_id": "CUST006",
+    "order_date": "2025-11-11T13:10:55Z",
+    "status": "Shipped",
+    "payment_method": "Apple Pay",
+    "payment_status": "Paid",
+    "subtotal": 104.97,
+    "tax": 9.45,
+    "shipping_cost": 0.00,
+    "discount": 10.50,
+    "total_amount": 103.92,
+    "shipping_address": {
+      "street": "987 Cedar Court",
+      "city": "Miami",
+      "state": "FL",
+      "zip_code": "33101",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD003",
+        "product_name": "Organic Cotton T-Shirt",
+        "quantity": 2,
+        "unit_price": 24.99,
+        "total_price": 49.98
+      },
+      {
+        "product_id": "PROD006",
+        "product_name": "LED Desk Lamp",
+        "quantity": 1,
+        "unit_price": 39.99,
+        "total_price": 39.99
+      },
+      {
+        "product_id": "PROD008",
+        "product_name": "Electric Kettle",
+        "quantity": 1,
+        "unit_price": 34.99,
+        "total_price": 34.99
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": "TRK4567890123"
+  },
+  {
+    "order_id": "ORD2025007",
+    "customer_id": "CUST007",
+    "order_date": "2025-11-14T10:05:20Z",
+    "status": "Processing",
+    "payment_method": "Credit Card",
+    "payment_status": "Paid",
+    "subtotal": 249.98,
+    "tax": 22.50,
+    "shipping_cost": 12.99,
+    "discount": 25.00,
+    "total_amount": 260.47,
+    "shipping_address": {
+      "street": "147 Willow Drive",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip_code": "94101",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD002",
+        "product_name": "Smart Fitness Watch",
+        "quantity": 1,
+        "unit_price": 199.99,
+        "total_price": 199.99
+      },
+      {
+        "product_id": "PROD005",
+        "product_name": "Yoga Mat Pro",
+        "quantity": 1,
+        "unit_price": 49.99,
+        "total_price": 49.99
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": null
+  },
+  {
+    "order_id": "ORD2025008",
+    "customer_id": "CUST008",
+    "order_date": "2025-11-07T15:40:12Z",
+    "status": "Delivered",
+    "payment_method": "PayPal",
+    "payment_status": "Paid",
+    "subtotal": 294.95,
+    "tax": 26.55,
+    "shipping_cost": 0.00,
+    "discount": 29.50,
+    "total_amount": 292.00,
+    "shipping_address": {
+      "street": "258 Spruce Street",
+      "city": "Chicago",
+      "state": "IL",
+      "zip_code": "60601",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD001",
+        "product_name": "Wireless Bluetooth Headphones",
+        "quantity": 1,
+        "unit_price": 79.99,
+        "total_price": 79.99
+      },
+      {
+        "product_id": "PROD007",
+        "product_name": "Leather Laptop Bag",
+        "quantity": 1,
+        "unit_price": 89.99,
+        "total_price": 89.99
+      },
+      {
+        "product_id": "PROD009",
+        "product_name": "Running Shoes",
+        "quantity": 1,
+        "unit_price": 119.99,
+        "total_price": 119.99
+      },
+      {
+        "product_id": "PROD010",
+        "product_name": "Portable Phone Charger",
+        "quantity": 1,
+        "unit_price": 19.99,
+        "total_price": 19.99
+      }
+    ],
+    "delivery_date": "2025-11-10T09:20:00Z",
+    "tracking_number": "TRK5678901234"
+  },
+  {
+    "order_id": "ORD2025009",
+    "customer_id": "CUST001",
+    "order_date": "2025-11-05T12:25:40Z",
+    "status": "Delivered",
+    "payment_method": "Credit Card",
+    "payment_status": "Paid",
+    "subtotal": 89.98,
+    "tax": 8.10,
+    "shipping_cost": 8.99,
+    "discount": 9.00,
+    "total_amount": 98.07,
+    "shipping_address": {
+      "street": "123 Maple Street",
+      "city": "Portland",
+      "state": "OR",
+      "zip_code": "97201",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD004",
+        "product_name": "Stainless Steel Water Bottle",
+        "quantity": 2,
+        "unit_price": 29.99,
+        "total_price": 59.98
+      },
+      {
+        "product_id": "PROD004",
+        "product_name": "Stainless Steel Water Bottle",
+        "quantity": 1,
+        "unit_price": 29.99,
+        "total_price": 29.99
+      }
+    ],
+    "delivery_date": "2025-11-08T11:15:00Z",
+    "tracking_number": "TRK6789012345"
+  },
+  {
+    "order_id": "ORD2025010",
+    "customer_id": "CUST003",
+    "order_date": "2025-11-13T17:55:10Z",
+    "status": "Cancelled",
+    "payment_method": "Credit Card",
+    "payment_status": "Refunded",
+    "subtotal": 199.99,
+    "tax": 18.00,
+    "shipping_cost": 8.99,
+    "discount": 0.00,
+    "total_amount": 0.00,
+    "shipping_address": {
+      "street": "789 Pine Road",
+      "city": "Seattle",
+      "state": "WA",
+      "zip_code": "98101",
+      "country": "USA"
+    },
+    "items": [
+      {
+        "product_id": "PROD002",
+        "product_name": "Smart Fitness Watch",
+        "quantity": 1,
+        "unit_price": 199.99,
+        "total_price": 199.99
+      }
+    ],
+    "delivery_date": null,
+    "tracking_number": null
+  }
+]
